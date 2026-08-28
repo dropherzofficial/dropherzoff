@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="430" height="105" viewBox="0 0 430 105"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Dropherz</title>
+  <desc id="desc">Dropherz Digital Growth Studio</desc>
+
+  <text x="10" y="52"
+        fill="#F5F3EA"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="48"
+        font-weight="700"
+        letter-spacing="6"
+        style="shape-rendering:geometricPrecision">
+    DROPHERZ
+  </text>
+
+  <rect x="120" y="19" width="22" height="5" rx="2.5" fill="#3A5A40"/>
+
+  <text x="12" y="91"
+        fill="#B9B6AE"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="25"
+        font-weight="600"
+        letter-spacing="2.4"
+        style="shape-rendering:geometricPrecision">
+    DIGITAL GROWTH STUDIO
+  </text>
+</svg>
